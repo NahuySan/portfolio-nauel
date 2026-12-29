@@ -41,7 +41,7 @@ export function Header() {
           className="text-xl font-bold tracking-tighter cursor-pointer text-foreground"
           onClick={() => scrollToSection("home")}
         >
-          NAHUEL<span className="text-primary">.</span>
+          NAHUEL<span className="text-primary"> ;</span>
         </div>
 
         {/* --- DESKTOP NAVIGATION (Ahora desde 1024px en adelante) --- */}

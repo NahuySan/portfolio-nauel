@@ -1,4 +1,4 @@
-import { Code2, Camera, Cpu } from "lucide-react";
+import { Code2, Cpu, Wrench } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { translations } from "../../data/translations";
 import { motion } from "motion/react";
@@ -10,7 +10,7 @@ export function About() {
   const skillIcons = [
     <Code2 size={40} key="dev" />,
     <Cpu size={40} key="auto" />,
-    <Camera size={40} key="design" />
+    <Wrench size={40} key="design" />
   ];
 
   return (

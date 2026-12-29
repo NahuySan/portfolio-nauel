@@ -168,7 +168,41 @@ export function LiquidHero() {
 
       <div className="absolute inset-0 bg-black/30 z-10 pointer-events-none" />
       <div className="absolute inset-0 bg-primary/4 z-10 pointer-events-none" />
+{/* Capas existentes */}
+      <div className="absolute inset-0 bg-black/30 z-10 pointer-events-none" />
+      <div className="absolute inset-0 bg-primary/4 z-10 pointer-events-none" />
 
+      {/* CAPA BLUEPRINT: se concentra detrás del texto y desaparece antes del retrato */}
+      <div className="absolute inset-0 z-10 pointer-events-none">
+        {/* Grilla técnica fina con máscara radial desplazada a la izquierda */}
+        <div
+          className="absolute inset-0"
+          style={{
+            // Líneas verdes muy tenues para que no peleen con el shader
+            backgroundImage:
+              "linear-gradient(to right, rgba(34, 197, 94, 0.10) 1px, transparent 1px), linear-gradient(to bottom, rgba(34, 197, 94, 0.07) 1px, transparent 1px)",
+            // Celdas más amplias que en móvil para pantallas de escritorio
+            backgroundSize: "48px 48px",
+            // Centro en X=24% (zona del título) y fade completo antes de llegar a la cara
+            maskImage:
+              "radial-gradient(ellipse 48% 68% at 24% 50%, #000 15%, transparent 100%)",
+            WebkitMaskImage:
+              "radial-gradient(ellipse 48% 68% at 24% 50%, #000 15%, transparent 100%)"
+          }}
+        />
+
+        {/* Cruces técnicas alineadas al mismo container que el título */}
+        <div className="hidden md:block relative container mx-auto px-24 h-full">
+          <span className="absolute top-28 left-24 font-mono text-xs text-primary/30 select-none">
+            +
+          </span>
+          <span className="absolute bottom-24 left-24 font-mono text-xs text-primary/25 select-none">
+            +
+          </span>
+        </div>
+      </div>
+
+      {/* Degradados existentes */}
       <div className="absolute bottom-0 left-0 right-0 h-50 bg-linear-to-t from-background via-background/80 to-transparent z-10 pointer-events-none" />
       <div className="absolute top-0 left-0 right-0 h-32 bg-linear-to-b from-background/60 to-transparent z-10 pointer-events-none" />
 

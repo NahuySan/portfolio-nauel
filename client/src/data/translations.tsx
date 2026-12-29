@@ -8,29 +8,29 @@ export const translations = {
       contact: "Contacto"
     },
     hero: {
-      titlePart1: "Desarrollador",
+      titlePart1: "Desarrollo",
       titlePart2: "Web ",
-      titlePart3: "Fotógrafo",
-      subtitle: "Transformando ideas complejas en interfaces simples, funcionales y visualmente potentes.",
+      titlePart3: "Automatización",
+      subtitle: "Aplicaciones web y sistemas para automatizar y optimizar flujos de trabajo.",
       btnProjects: "Ver Proyectos",
       btnContact: "Contactar"
-    },    
+    },
     about: {
       title: "Sobre ",
       titleHighlight: "Mí",
-      description: "Soy Nahuel Sanchez, un creativo multidisciplinario de Misiones en constante evolución. Combino la precisión técnica de la informática con la perspectiva artística de la fotografía. Siempre esforzándome por crear proyectos que no solo funcionen, sino que sean visualmente atractivos.",
+      description: "Soy Nahuel Sánchez. Me dedico al desarrollo web. Recibido de técnico superior en Automatización y Robótica y en Diseño Electromecánico; actualmente cursando la Licenciatura en Ciberdefensa. Me enfoco en entender cómo funcionan las cosas para diseñar sistemas eficientes que aporten utilidad.",
       skills: [
         {
           title: "Desarrollo Web",
-          description: "Construyo plataformas digitales robustas y escalables, buscando siempre un código limpio y estructurado para que cada sitio sea rápido, seguro y fácil de navegar."
+          description: "Armo sitios y aplicaciones web desde cero, pensando en que el código sea mantenible y que cualquiera pueda usarlos sin perderse."
         },
         {
           title: "Automatización",
-          description: "Diseño sistemas que delegan tareas repetitivas a la tecnología. Me enfoco en optimizar los flujos de trabajo para ganar eficiencia y eliminar errores manuales."
+          description: "Creo scripts y herramientas para sacarme de encima tareas repetitivas, sobre todo cuando toca procesar muchos datos o archivos."
         },
         {
-          title: "Fotografía & Diseño",
-          description: "Capturo momentos con una mirada artística y técnica, y diseño interfaces que priorizan la estética y la experiencia."
+          title: "Hardware y Sistemas",
+          description: "Me gusta sacar el código de la pantalla. Combino software con electrónica y control industrial."
         }
       ]
     },
@@ -39,31 +39,39 @@ export const translations = {
       explore: "EXPLORAR",
       repo: "REPOSITORIO",
       items: {
+        python: {
+          title: "Catálogo Automatizado",
+          description: "App web que arma catálogos PDF de más de 500 productos a partir de un CSV. La hice para reemplazar un flujo viejo de escritorio."
+        },
+        optiKnot: {
+          title: "OptiKnot — Saneadora Óptica",
+          description: "Prototipo de banco que detecta nudos en tablas de madera mediante visión artificial y marca dónde cortar usando un láser."
+        },
+        eagleView: {
+          title: "Eagle View",
+          description: "Tienda de fotos y videos aéreos. Armé un script local en Python para generar vistas previas con marca de agua y preparar el CSV de carga masiva."
+        },
         corchazo: {
           title: "Sitio de la Banda Corchazo",
-          description: "Web oficial de la banda de hard rock. Contenido fotográfico de mi autoría."
+          description: "Web oficial de la banda de hard rock, hecha a medida sobre WordPress."
         },
         inBloom: {
-          title: "InBloom e-commerce",
-          description: "Indumentaria femenina integrada con MercadoPago."
+          title: "In Bloom E-commerce",
+          description: "Tienda online de indumentaria con Mercado Pago y funciones a medida en PHP."
         },
         wappa: {
           title: "Wappa E-commerce",
-          description: "Indumentaria femenina y perfumería integrada con MercadoPago."
-        },
-        python: {
-          title: "Catálogo Automatizado",
-          description: "Gestión y visualización de inventario masivo."
+          description: "Tienda online de indumentaria y perfumería integrada con Mercado Pago."
         }
       }
     },
     photography: {
-      title: "Perspectiva ",
-      titleHighlight: "Visual",
-      subtitle: "Éste es un resumen conciso de mi trayectoria en la fotografía. ¡Espero que lo disfrutes!",
+      title: "Fuera del ",
+      titleHighlight: "Código",
+      subtitle: "La fotografía es algo que disfruto mucho, te invito a ver algo de lo que fotografié a través de éstos años.",
       viewGallery: "Ver Galería",
       categories: {
-        Naturaleza: "Naturaleza Y Vida Silvestre",
+        Naturaleza: "Naturaleza y Vida Silvestre",
         Urbano: "Urbano",
         Paisaje: "Paisaje",
         Eventos: "Eventos",
@@ -71,7 +79,7 @@ export const translations = {
         Animales: "Animales",
         Libre: "Libre"
       }
-    },    
+    },
     contact: {
       title: "Contacto",
       subtitle: "¿Tenés algún proyecto en mente o buscás colaborar? Me gustaría saber de vos.",
@@ -84,13 +92,12 @@ export const translations = {
       formMessage: "Mensaje",
       formMessagePlaceholder: "Contame sobre tu proyecto...",
       sendButton: "Enviar Mensaje"
-    }, 
+    },
     footer: {
-      text: "Diseñado y desarrollado con dedicación desde Misiones, Argentina.",
+      text: "Diseñado y desarrollado desde Misiones, Argentina.",
       rights: "Todos los derechos reservados.",
       linksTitle: "Navegación"
-    },
-
+    }
   },
   en: {
     nav: {
@@ -99,31 +106,31 @@ export const translations = {
       projects: "Projects",
       photography: "Photography",
       contact: "Contact"
-    },    
+    },
     hero: {
       titlePart1: "Web",
-      titlePart2: "Developer",
-      titlePart3: "Photographer",
-      subtitle: "Transforming complex ideas into simple, functional, and visually powerful interfaces.",
+      titlePart2: "Development",
+      titlePart3: "Automation",
+      subtitle: "Web apps and automated workflows to handle repetitive tasks.",
       btnProjects: "View Projects",
       btnContact: "Contact Me"
     },
     about: {
       title: "About ",
       titleHighlight: "Me",
-      description: "I am Nahuel Sanchez, a multidisciplinary creative from Misiones. I combine the technical precision of computing with the artistic perspective of photography. Always striving to create projects that not only work but are visually appealing.",
+      description: "I'm Nahuel Sánchez, a web developer from Misiones. Graduated in Automation & Robotics and Electromechanical Design, currently studying Cyber Defense. Focused on understanding how things work to design efficient and useful systems.",
       skills: [
         {
           title: "Web Development",
-          description: "I build robust and scalable digital platforms, always striving for clean and structured code to ensure every site is fast, secure, and easy to navigate."
+          description: "I build websites and web apps from scratch, keeping the code clean and the interface simple to use."
         },
         {
           title: "Automation",
-          description: "I design systems that delegate repetitive tasks to technology. My focus is on optimizing workflows to drive efficiency and eliminate manual errors."
+          description: "I create scripts and small tools to get rid of repetitive work, especially when dealing with large catalogs or batches of files."
         },
         {
-          title: "Photography & Design",
-          description: "I capture moments with an artistic and technical eye, and design interfaces that prioritize aesthetics and experience."
+          title: "Hardware & Systems",
+          description: "I like taking code off the screen. I combine software together with electronics and industrial control."
         }
       ]
     },
@@ -132,28 +139,36 @@ export const translations = {
       explore: "EXPLORE",
       repo: "REPOSITORY",
       items: {
+        python: {
+          title: "Automated Catalog",
+          description: "Web app that builds 500+ product PDF catalogs straight from a CSV. Built it to replace an old desktop workflow."
+        },
+        optiKnot: {
+          title: "OptiKnot — Timber Defect Prototype",
+          description: "Benchtop prototype that spots knots in timber planks through artificial vision and marks cut lines with a laser."
+        },
+        eagleView: {
+          title: "Eagle View",
+          description: "Aerial stock footage store. Created a local Python script to generate watermarked previews and prep CSVs for bulk upload."
+        },
         corchazo: {
           title: "Corchazo Band Site",
-          description: "Official hard rock band website. Photographic content of my own creation."
+          description: "Official website for the hard rock band, custom-built on WordPress."
         },
         inBloom: {
           title: "In Bloom E-Commerce",
-          description: "Women's clothing store integrated with MercadoLibre."
+          description: "Apparel storefront with Mercado Pago checkout and custom PHP tweaks."
         },
         wappa: {
-          title: "Wappa E-commerce",
-          description: "Women's clothing and perfumery store integrated with a management panel."
-        },
-        python: {
-          title: "Automated Catalog",
-          description: "Management and visualization of massive inventory."
+          title: "Wappa E-Commerce",
+          description: "Online store for apparel and perfumery, integrated with Mercado Pago."
         }
       }
-    },    
+    },
     photography: {
-      title: "Visual ",
-      titleHighlight: "Perspective",
-      subtitle: "This is a concise summary of my trayectory in photography. I hope you enjoy it!",
+      title: "Beyond ",
+      titleHighlight: "Code",
+      subtitle: "Photography is something I really enjoy, I invite you to see some of the photos I've taken through these years.",
       viewGallery: "View Gallery",
       categories: {
         Naturaleza: "Nature and Wildlife",
@@ -170,7 +185,7 @@ export const translations = {
       subtitle: "Have a project in mind or looking to collaborate? I'd like to hear from you.",
       emailLabel: "Email",
       locationLabel: "Location",
-      locationValue: "Jardín América, Misiones",
+      locationValue: "Jardín América, Misiones, Argentina",
       formName: "Name",
       formNamePlaceholder: "Your name",
       formEmailPlaceholder: "you@email.com",
@@ -179,9 +194,9 @@ export const translations = {
       sendButton: "Send Message"
     },
     footer: {
-      text: "Designed and developed with dedication from Misiones, Argentina.",
+      text: "Designed and developed in Misiones, Argentina.",
       rights: "All rights reserved.",
       linksTitle: "Navigation"
-    },
+    }
   }
 };

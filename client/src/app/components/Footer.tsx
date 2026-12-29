@@ -25,7 +25,7 @@ export function Footer() {
             <div className="text-2xl font-bold tracking-tighter mb-4">
               NAHUEL<span className="text-primary">.</span>
               <span className="block text-[10px] tracking-[0.3em] text-muted-foreground font-medium mt-1 uppercase">
-                Dev & Photography
+                Dev & Automation
               </span>
             </div>
             <p className="text-sm text-muted-foreground max-w-xs mx-auto md:mx-0 leading-relaxed italic">
